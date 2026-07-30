@@ -1,0 +1,9 @@
+{
+  "name": "lin-zhi-ai-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/update-portfolio-copy.mjs && node scripts/build-static.mjs"
+  }
+}
